@@ -1,0 +1,206 @@
+{
+  "pipelineVersion": 1,
+  "asset": "FinalDoor",
+  "category": "Ending",
+  "targetScene": "EndingScene",
+  "purpose": "エンディングの最終扉",
+  "fbx": "FinalDoor.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 2460,
+  "materials": [
+    {
+      "name": "U_FinalDoor_Frame",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_FinalDoor_Frame_BaseColor.png",
+      "metallicGlossMap": "Textures/U_FinalDoor_Frame_MetallicSmoothness.png",
+      "normalMap": "Textures/U_FinalDoor_Frame_Normal.png",
+      "occlusionMap": "Textures/U_FinalDoor_Frame_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.5800000000000001,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_FinalDoor_Seam",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 20.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_FinalDoor_Backlight",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 6.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitOff",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#1A1B1C",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#000000",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Leaf_L",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Leaf_R",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Frame",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_DoorLight",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_DoorLight",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "spotAngle",
+          "value": "110"
+        },
+        {
+          "key": "range",
+          "value": "16"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    }
+  ],
+  "hierarchy": [
+    {
+      "name": "Col_Leaf_L",
+      "parent": "DoorPivot_L"
+    },
+    {
+      "name": "Leaf_L",
+      "parent": "DoorPivot_L"
+    },
+    {
+      "name": "Col_Leaf_R",
+      "parent": "DoorPivot_R"
+    },
+    {
+      "name": "Leaf_R",
+      "parent": "DoorPivot_R"
+    }
+  ],
+  "generatedAt": "2026-10-19 13:01:19"
+}

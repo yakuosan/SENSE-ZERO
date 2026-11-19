@@ -1,0 +1,2356 @@
+{
+  "pipelineVersion": 1,
+  "asset": "SenseZeroFacility",
+  "category": "Hub",
+  "targetScene": "HubScene",
+  "purpose": "ハブ棟（施設全体）",
+  "fbx": "SenseZeroFacility.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 43640,
+  "materials": [
+    {
+      "name": "SZ_PaintWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.5800000000000001,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResin",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#A9ABA9",
+      "metallic": 0.0,
+      "smoothness": 0.7,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Joint",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#8C8E8C",
+      "metallic": 0.0,
+      "smoothness": 0.4,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Void",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#F4F6F6",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 4.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Cove",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#F4F6F6",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 2.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_RubberBlack",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#141516",
+      "metallic": 0.0,
+      "smoothness": 0.12,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitOff",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#1A1B1C",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#000000",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_GlassObservation",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#040506",
+      "metallic": 0.0,
+      "smoothness": 0.96,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PlasticWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.42000000000000004,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Observer",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_SenseZeroFacility_Observer_BaseColor.png",
+      "metallicGlossMap": "Textures/U_SenseZeroFacility_Observer_MetallicSmoothness.png",
+      "normalMap": "Textures/U_SenseZeroFacility_Observer_Normal.png",
+      "occlusionMap": "Textures/U_SenseZeroFacility_Observer_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitSignal",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#202224",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 3.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_ScanGate",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_SenseZeroFacility_ScanGate_BaseColor.png",
+      "metallicGlossMap": "Textures/U_SenseZeroFacility_ScanGate_MetallicSmoothness.png",
+      "normalMap": "Textures/U_SenseZeroFacility_ScanGate_Normal.png",
+      "occlusionMap": "Textures/U_SenseZeroFacility_ScanGate_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Guide",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#E8EAEA",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 0.9,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Pillar",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_SenseZeroFacility_Pillar_BaseColor.png",
+      "metallicGlossMap": "Textures/U_SenseZeroFacility_Pillar_MetallicSmoothness.png",
+      "normalMap": "Textures/U_SenseZeroFacility_Pillar_Normal.png",
+      "occlusionMap": "Textures/U_SenseZeroFacility_Pillar_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_PillarTop",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 0.5,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_SenseZeroFacility_PillarTop_BaseColor.png",
+      "metallicGlossMap": "Textures/U_SenseZeroFacility_PillarTop_MetallicSmoothness.png",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": "Textures/U_SenseZeroFacility_PillarTop_Emission.png"
+    },
+    {
+      "name": "U_SenseZeroFacility_Door",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_SenseZeroFacility_Door_BaseColor.png",
+      "metallicGlossMap": "Textures/U_SenseZeroFacility_Door_MetallicSmoothness.png",
+      "normalMap": "Textures/U_SenseZeroFacility_Door_Normal.png",
+      "occlusionMap": "Textures/U_SenseZeroFacility_Door_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_SenseZeroFacility_Shaft",
+      "library": false,
+      "surface": "additive",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 0.12,
+      "emissionControlledByScript": false,
+      "doubleSided": true,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Trg_Corridor_0",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Corridor_1",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Corridor_2",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Corridor_3",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Corridor_4",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_SealedEntrance",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Bench",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Dais",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Pillar",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Door_0",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Door_1",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Door_2",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Door_3",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Door_4",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Floor",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Walls",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_PlayerSpawn",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ArrivalPanel0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ArrivalPanel1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ArrivalPanel2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ArrivalPanel3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeArrival",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbePassage",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_0_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_0_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_0_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_0_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeWing_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_1_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_1_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_1_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_1_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeWing_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_2_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_2_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_2_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_2_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeWing_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_3_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_3_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_3_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_3_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeWing_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_4_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_4_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_4_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WingLamp_4_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeWing_4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Skylight",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight5",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight6",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight7",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight8",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight9",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight10",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight11",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight12",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight13",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Downlight14",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ProbeAtrium",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Trg_Corridor_0",
+      "type": "CorridorTrigger",
+      "values": [
+        {
+          "key": "gameIndex",
+          "value": "0"
+        }
+      ],
+      "refs": [
+        {
+          "key": "corridorRenderer",
+          "target": "Wing_StatusLamp_0"
+        },
+        {
+          "key": "doorLeft",
+          "target": "Wing_DoorPivot_L_0"
+        },
+        {
+          "key": "doorRight",
+          "target": "Wing_DoorPivot_R_0"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Corridor_1",
+      "type": "CorridorTrigger",
+      "values": [
+        {
+          "key": "gameIndex",
+          "value": "1"
+        }
+      ],
+      "refs": [
+        {
+          "key": "corridorRenderer",
+          "target": "Wing_StatusLamp_1"
+        },
+        {
+          "key": "doorLeft",
+          "target": "Wing_DoorPivot_L_1"
+        },
+        {
+          "key": "doorRight",
+          "target": "Wing_DoorPivot_R_1"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Corridor_2",
+      "type": "CorridorTrigger",
+      "values": [
+        {
+          "key": "gameIndex",
+          "value": "2"
+        }
+      ],
+      "refs": [
+        {
+          "key": "corridorRenderer",
+          "target": "Wing_StatusLamp_2"
+        },
+        {
+          "key": "doorLeft",
+          "target": "Wing_DoorPivot_L_2"
+        },
+        {
+          "key": "doorRight",
+          "target": "Wing_DoorPivot_R_2"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Corridor_3",
+      "type": "CorridorTrigger",
+      "values": [
+        {
+          "key": "gameIndex",
+          "value": "3"
+        }
+      ],
+      "refs": [
+        {
+          "key": "corridorRenderer",
+          "target": "Wing_StatusLamp_3"
+        },
+        {
+          "key": "doorLeft",
+          "target": "Wing_DoorPivot_L_3"
+        },
+        {
+          "key": "doorRight",
+          "target": "Wing_DoorPivot_R_3"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Corridor_4",
+      "type": "CorridorTrigger",
+      "values": [
+        {
+          "key": "gameIndex",
+          "value": "4"
+        }
+      ],
+      "refs": [
+        {
+          "key": "corridorRenderer",
+          "target": "Wing_StatusLamp_4"
+        },
+        {
+          "key": "doorLeft",
+          "target": "Wing_DoorPivot_L_4"
+        },
+        {
+          "key": "doorRight",
+          "target": "Wing_DoorPivot_R_4"
+        }
+      ]
+    },
+    {
+      "target": "Sock_ArrivalPanel0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.1,1.1"
+        },
+        {
+          "key": "intensity",
+          "value": "2.5"
+        },
+        {
+          "key": "color",
+          "value": "#EEF3F7"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ArrivalPanel1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.1,1.1"
+        },
+        {
+          "key": "intensity",
+          "value": "2.5"
+        },
+        {
+          "key": "color",
+          "value": "#EEF3F7"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ArrivalPanel2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.1,1.1"
+        },
+        {
+          "key": "intensity",
+          "value": "2.5"
+        },
+        {
+          "key": "color",
+          "value": "#EEF3F7"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ArrivalPanel3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.1,1.1"
+        },
+        {
+          "key": "intensity",
+          "value": "2.5"
+        },
+        {
+          "key": "color",
+          "value": "#EEF3F7"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeArrival",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "8.00,4.00,8.00"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbePassage",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "3.40,4.00,4.00"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_0_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_0_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_0_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_0_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeWing_0",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "2.00,3.00,9.80"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_1_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_1_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_1_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_1_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeWing_1",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "9.94,3.00,4.93"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_2_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_2_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_2_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_2_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeWing_2",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "7.38,3.00,9.10"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_3_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_3_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_3_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_3_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeWing_3",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "7.38,3.00,9.10"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_4_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_4_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_4_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_WingLamp_4_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.15,0.1"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#F4F6F8"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeWing_4",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "9.94,3.00,4.93"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Skylight",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "40"
+        },
+        {
+          "key": "range",
+          "value": "14"
+        },
+        {
+          "key": "intensity",
+          "value": "8"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight4",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight5",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight6",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight7",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight8",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight9",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight10",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight11",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight12",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight13",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Downlight14",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "range",
+          "value": "6"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_ProbeAtrium",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "16.40,10.50,16.40"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    }
+  ],
+  "hierarchy": [
+    {
+      "name": "Wing_DoorKick_L_0",
+      "parent": "Wing_DoorPivot_L_0"
+    },
+    {
+      "name": "Wing_DoorLeaf_L_0",
+      "parent": "Wing_DoorPivot_L_0"
+    },
+    {
+      "name": "Wing_DoorSeal_0",
+      "parent": "Wing_DoorPivot_L_0"
+    },
+    {
+      "name": "Wing_DoorWindow_0",
+      "parent": "Wing_DoorPivot_L_0"
+    },
+    {
+      "name": "Wing_DoorKick_L_1",
+      "parent": "Wing_DoorPivot_L_1"
+    },
+    {
+      "name": "Wing_DoorLeaf_L_1",
+      "parent": "Wing_DoorPivot_L_1"
+    },
+    {
+      "name": "Wing_DoorSeal_1",
+      "parent": "Wing_DoorPivot_L_1"
+    },
+    {
+      "name": "Wing_DoorWindow_1",
+      "parent": "Wing_DoorPivot_L_1"
+    },
+    {
+      "name": "Wing_DoorKick_L_2",
+      "parent": "Wing_DoorPivot_L_2"
+    },
+    {
+      "name": "Wing_DoorLeaf_L_2",
+      "parent": "Wing_DoorPivot_L_2"
+    },
+    {
+      "name": "Wing_DoorSeal_2",
+      "parent": "Wing_DoorPivot_L_2"
+    },
+    {
+      "name": "Wing_DoorWindow_2",
+      "parent": "Wing_DoorPivot_L_2"
+    },
+    {
+      "name": "Wing_DoorKick_L_3",
+      "parent": "Wing_DoorPivot_L_3"
+    },
+    {
+      "name": "Wing_DoorLeaf_L_3",
+      "parent": "Wing_DoorPivot_L_3"
+    },
+    {
+      "name": "Wing_DoorSeal_3",
+      "parent": "Wing_DoorPivot_L_3"
+    },
+    {
+      "name": "Wing_DoorWindow_3",
+      "parent": "Wing_DoorPivot_L_3"
+    },
+    {
+      "name": "Wing_DoorKick_L_4",
+      "parent": "Wing_DoorPivot_L_4"
+    },
+    {
+      "name": "Wing_DoorLeaf_L_4",
+      "parent": "Wing_DoorPivot_L_4"
+    },
+    {
+      "name": "Wing_DoorSeal_4",
+      "parent": "Wing_DoorPivot_L_4"
+    },
+    {
+      "name": "Wing_DoorWindow_4",
+      "parent": "Wing_DoorPivot_L_4"
+    },
+    {
+      "name": "Wing_DoorKick_R_0",
+      "parent": "Wing_DoorPivot_R_0"
+    },
+    {
+      "name": "Wing_DoorLeaf_R_0",
+      "parent": "Wing_DoorPivot_R_0"
+    },
+    {
+      "name": "Wing_DoorKick_R_1",
+      "parent": "Wing_DoorPivot_R_1"
+    },
+    {
+      "name": "Wing_DoorLeaf_R_1",
+      "parent": "Wing_DoorPivot_R_1"
+    },
+    {
+      "name": "Wing_DoorKick_R_2",
+      "parent": "Wing_DoorPivot_R_2"
+    },
+    {
+      "name": "Wing_DoorLeaf_R_2",
+      "parent": "Wing_DoorPivot_R_2"
+    },
+    {
+      "name": "Wing_DoorKick_R_3",
+      "parent": "Wing_DoorPivot_R_3"
+    },
+    {
+      "name": "Wing_DoorLeaf_R_3",
+      "parent": "Wing_DoorPivot_R_3"
+    },
+    {
+      "name": "Wing_DoorKick_R_4",
+      "parent": "Wing_DoorPivot_R_4"
+    },
+    {
+      "name": "Wing_DoorLeaf_R_4",
+      "parent": "Wing_DoorPivot_R_4"
+    }
+  ],
+  "generatedAt": "2026-10-19 09:03:55"
+}

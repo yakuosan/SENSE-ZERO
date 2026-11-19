@@ -1,0 +1,505 @@
+<title>SENSE / 0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap">
+<style>
+/* Layout: 感覚検査施設の「検査記録ファイル」。書類番号とトンボの付いた暗い紙面を、上から順にめくっていく。
+   色は施設の 4 つの無彩色だけ。各検査の固有色は、その検査の欄の中でだけ、1 色ずつ使う。
+   夜の施設として暗い紙面に決めている（1 つの見た目に固定する）。 */
+:root {
+  --void:  #0E0F10;   /* 黒：施設の暗闇、ページの地 */
+  --sheet: #151719;   /* 書類の紙面 */
+  --rule:  #2C2F31;   /* 罫線 */
+  --dark:  #3A3C3E;   /* 暗灰 */
+  --dim:   #8A8D8B;   /* 見出しの小さな文字 */
+  --light: #B8BAB8;   /* 明灰：本文 */
+  --white: #E8E8E4;   /* 白：見出し・強調 */
+  --c0: #E0453A; --c1: #F0A030; --c2: #4CC38A; --c3: #8A5CF5; --c4: #3D7FF0;
+  --acc: var(--white);
+  --mono: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --jp: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+  --measure: 34em;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--void); scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--void); color: var(--light); font-family: var(--jp); font-weight: 300; font-size: 16px; line-height: 1.85; letter-spacing: .02em; }
+img, video { max-width: 100%; display: block; }
+a { color: var(--white); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 1px solid var(--white); outline-offset: 3px; }
+h1, h2, h3 { margin: 0; font-weight: 400; text-wrap: balance; color: var(--white); }
+p { margin: 0; }
+.mono { font-family: var(--mono); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.label { font-family: var(--mono); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--dim); font-weight: 400; }
+
+/* ── 上の帯 ───────────────────────────────── */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: color-mix(in srgb, var(--void) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; }
+.bar .mark { font-family: var(--mono); font-size: 15px; color: var(--white); text-decoration: none; letter-spacing: .08em; white-space: nowrap; }
+.bar nav { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+.bar nav a { font-size: 13px; color: var(--light); text-decoration: none; white-space: nowrap; }
+.bar nav a:hover { color: var(--white); }
+
+/* ── 表紙 ─────────────────────────────────── */
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--rule); }
+.hero video, .hero .still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(.2) brightness(.42); }
+.hero .shade { position: absolute; inset: 0; background: linear-gradient(90deg, var(--void) 0%, color-mix(in srgb, var(--void) 70%, transparent) 46%, transparent 100%); }
+.hero .wrap { position: relative; padding-block: 120px 96px; display: grid; gap: 28px; }
+.doc { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--dim); line-height: 1.9; }
+.logo { font-family: var(--mono); font-weight: 400; font-size: clamp(56px, 11vw, 132px); line-height: .95; letter-spacing: .04em; color: var(--white); }
+.senses { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; letter-spacing: .16em; color: var(--dim); }
+.senses span { display: inline-flex; align-items: center; gap: 7px; }
+.senses i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: block; animation: off 1s ease forwards; animation-delay: calc(1.2s + var(--n) * .55s); }
+@keyframes off { to { background: transparent; box-shadow: inset 0 0 0 1px var(--dark); } }
+@media (prefers-reduced-motion: reduce) { .senses i { animation: none; } }
+.copy { font-size: clamp(22px, 3.2vw, 32px); font-weight: 300; line-height: 1.7; letter-spacing: .1em; color: var(--white); }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: 6px 36px; border-top: 1px solid var(--dark); padding-top: 18px; max-width: 640px; }
+.facts dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em; color: var(--dim); }
+.facts dd { margin: 0; font-size: 14px; color: var(--white); font-weight: 400; }
+.cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn { font-family: var(--mono); font-size: 13px; letter-spacing: .12em; color: var(--white); text-decoration: none; border: 1px solid var(--light); padding: 10px 18px; }
+.btn:hover { background: var(--white); color: var(--void); }
+.btn.ghost { border-color: var(--dark); color: var(--light); }
+
+/* ── 書類の 1 枚（各セクション）─────────────── */
+.sheet { border-bottom: 1px solid var(--rule); position: relative; }
+.sheet > .wrap { padding-block: 96px; display: grid; gap: 44px; }
+.sheet-head { display: grid; gap: 10px; }
+.sheet-head h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: .06em; }
+.sheet-head p { max-width: var(--measure); color: var(--light); }
+.ticks { position: absolute; inset: 22px; pointer-events: none; }
+.ticks::before, .ticks::after { content: ""; position: absolute; width: 13px; height: 13px; background:
+  linear-gradient(var(--dark), var(--dark)) center / 1px 100% no-repeat, linear-gradient(var(--dark), var(--dark)) center / 100% 1px no-repeat; }
+.ticks::before { left: 0; top: 0; } .ticks::after { right: 0; bottom: 0; }
+
+/* コンセプト */
+.thesis { font-size: clamp(26px, 4vw, 44px); font-weight: 300; line-height: 1.5; color: var(--white); letter-spacing: .06em; max-width: 18em; }
+.thesis b { font-weight: 500; }
+.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--dark); }
+.rules > div { padding: 22px 26px 4px 0; display: grid; gap: 8px; align-content: start; }
+.rules > div + div { padding-left: 26px; border-left: 1px solid var(--rule); }
+.rules h3 { font-size: 19px; }
+.rules p { font-size: 14.5px; }
+.rules .ex { font-size: 13px; color: var(--dim); }
+
+/* 5 つの検査 */
+.exams { display: grid; gap: 0; }
+.exam { --acc: var(--c); display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 40px; padding-block: 52px; border-top: 1px solid var(--rule); align-items: start; }
+.exam:nth-child(even) .shots { order: 2; }
+.shots { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.shots figure { margin: 0; position: relative; background: #000; }
+.shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.shots .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.shots figcaption { position: absolute; left: 0; bottom: 0; background: color-mix(in srgb, var(--void) 82%, transparent); color: var(--light); font-size: 11.5px; padding: 3px 10px; }
+.exam-text { display: grid; gap: 18px; min-width: 0; }
+.exam-no { display: flex; align-items: baseline; gap: 14px; }
+.exam-no .n { font-family: var(--mono); font-size: 13px; letter-spacing: .2em; color: var(--dim); }
+.exam-no .sense { font-size: 13px; color: var(--acc); font-weight: 500; letter-spacing: .14em; }
+.exam h3 { font-size: clamp(26px, 3.2vw, 34px); letter-spacing: .04em; }
+.exam .tag { font-size: 18px; color: var(--white); font-weight: 400; line-height: 1.6; }
+.spec { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); margin: 0; border-top: 1px solid var(--dark); }
+.spec dt, .spec dd { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; }
+.spec dt { font-size: 12px; color: var(--dim); padding-top: 12px; }
+.skill { display: inline-flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--dim); }
+.skill b { font-family: var(--jp); font-size: 15px; letter-spacing: .2em; font-weight: 500; color: var(--white); border: 1px solid var(--acc); padding: 2px 12px; }
+
+/* 進み方 */
+.flow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: end; }
+.stages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; align-items: end; height: 210px; }
+.stages div { background: var(--dark); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; font-family: var(--mono); font-size: 12px; color: var(--white); position: relative; }
+.stages div:nth-child(-n+2) { background: color-mix(in srgb, var(--light) 25%, var(--sheet)); }
+.stages div.pass { background: var(--white); color: var(--void); }
+.stages div.pass::before { content: "PASS"; position: absolute; top: -24px; font-size: 11px; letter-spacing: .2em; color: var(--white); }
+.flow ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.flow li { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--rule); padding-top: 12px; font-size: 15px; }
+.flow li span { font-family: var(--mono); font-size: 11px; letter-spacing: .18em; color: var(--dim); padding-top: 4px; }
+
+/* 世界観 */
+.world { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.world img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.voice { font-size: clamp(22px, 2.6vw, 28px); font-weight: 300; color: var(--white); letter-spacing: .08em; line-height: 1.7; }
+.voice small { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--dim); margin-bottom: 8px; }
+.world .body { display: grid; gap: 22px; }
+.log { border-left: 1px solid var(--dark); padding-left: 20px; display: grid; gap: 6px; }
+.log p { color: var(--white); font-size: 15.5px; line-height: 1.9; }
+
+/* 結末 */
+.endings { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; }
+.endings figure { margin: 0; display: grid; gap: 12px; align-content: start; }
+.endings .img { aspect-ratio: 16 / 10; background: #000; overflow: hidden; display: grid; place-items: center; }
+.endings .img img { width: 100%; height: 100%; object-fit: cover; }
+.endings .card { text-align: center; color: var(--white); font-size: 17px; letter-spacing: .14em; line-height: 1.8; }
+.endings .card small { display: block; font-size: 11px; color: var(--dim); letter-spacing: .2em; }
+.endings h3 { font-size: 20px; letter-spacing: .08em; }
+.endings p { font-size: 14px; }
+.lamps { display: flex; gap: 10px; }
+.lamps i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); display: block; }
+.lamps i.off { background: transparent; box-shadow: inset 0 0 0 1px var(--dark); }
+.reveal { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px; align-items: center; border-top: 1px solid var(--rule); padding-top: 40px; }
+.reveal img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.reveal ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.reveal li { border-top: 2px solid var(--c); padding-top: 8px; font-size: 13px; }
+.reveal li b { display: block; font-weight: 500; color: var(--white); font-size: 15px; letter-spacing: .14em; }
+
+/* 映像 */
+.film video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--rule); }
+.film .meta { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; letter-spacing: .16em; color: var(--dim); margin-top: 10px; }
+
+/* アート */
+.art { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.6fr); gap: 48px; }
+.swatch { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.swatch div { aspect-ratio: 4 / 3; border: 1px solid var(--rule); background: var(--s); display: flex; align-items: flex-end; padding: 6px; font-family: var(--mono); font-size: 10px; color: var(--t); }
+.swatch.acc { grid-template-columns: repeat(5, 1fr); margin-top: 6px; }
+.swatch.acc div { aspect-ratio: 3 / 1; border: 0; }
+.art ul { margin: 18px 0 0; padding-left: 1.1em; font-size: 14.5px; display: grid; gap: 4px; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.gallery figure { margin: 0; position: relative; }
+.gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; background: #222; }
+.gallery figcaption { position: absolute; left: 0; bottom: 0; font-size: 11px; background: color-mix(in srgb, var(--void) 80%, transparent); padding: 2px 8px; }
+
+footer .wrap { padding-block: 56px; display: grid; gap: 18px; }
+footer .end { font-size: clamp(18px, 2.4vw, 24px); color: var(--white); letter-spacing: .2em; font-weight: 300; }
+footer .small { font-size: 12.5px; color: var(--dim); }
+
+@media (max-width: 880px) {
+  .exam, .world, .flow, .reveal, .art { grid-template-columns: minmax(0, 1fr); }
+  .exam:nth-child(even) .shots { order: 0; }
+  .rules { grid-template-columns: minmax(0, 1fr); }
+  .rules > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); }
+  .endings { grid-template-columns: minmax(0, 1fr); }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sheet > .wrap { padding-block: 64px; }
+  .hero .wrap { padding-block: 72px 64px; }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .reveal ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bar nav { display: none; }
+}
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">SENSE / 0</a>
+    <nav aria-label="ページ内">
+      <a href="#concept">コンセプト</a>
+      <a href="#exams">5 つの検査</a>
+      <a href="#world">世界観</a>
+      <a href="#endings">結末</a>
+      <a href="#film">映像</a>
+      <a href="#art">アート</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="still" src="img/hero.jpg" alt="">
+  <video src="hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="doc">SZ-DOC-000　感覚検査施設<br>被験者ID：∅　種別：被験者</div>
+    <h1 class="logo">SENSE / 0</h1>
+    <div class="senses" aria-label="5 つの感覚">
+      <span><i style="--c: var(--c0); --n: 0"></i>視覚</span>
+      <span><i style="--c: var(--c1); --n: 1"></i>聴覚</span>
+      <span><i style="--c: var(--c2); --n: 2"></i>距離感</span>
+      <span><i style="--c: var(--c3); --n: 3"></i>時間感覚</span>
+      <span><i style="--c: var(--c4); --n: 4"></i>奥行き</span>
+    </div>
+    <p class="copy">感覚を、ひとつずつ預かります。<br>それでも世界を読めるなら──</p>
+    <dl class="facts">
+      <div><dt>GENRE</dt><dd>一人称 感覚剥奪 検査アクション</dd></div>
+      <div><dt>PLATFORM</dt><dd>PC ブラウザ（WebGL）</dd></div>
+      <div><dt>PLAY TIME</dt><dd>1 周 20〜30 分</dd></div>
+    </dl>
+    <div class="cta">
+      <a class="btn" href="#film">映像を見る</a>
+      <a class="btn ghost" href="#exams">5 つの検査</a>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="concept">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-001 / CONCEPT</span>
+      <p class="thesis">誰もが知っている 5 つの遊びで、感覚を 1 つずつ奪う。<b>運や回数ではなく、読む技術で上手くなる。</b></p>
+    </div>
+    <div class="rules">
+      <div>
+        <span class="label">READABLE CUE</span>
+        <h3>読めば分かる手がかり</h3>
+        <p>奪った感覚の代わりに、必ず別の手がかりを置く。読み取る技術そのものが、上達の中身になる。</p>
+        <p class="ex">音の無い部屋では、鬼の掛け声を 10 個のランプが光で唱える。</p>
+      </div>
+      <div>
+        <span class="label">VISIBLE ERROR</span>
+        <h3>ずれが分かる結果</h3>
+        <p>外れたら「どちらに・どれだけ」外れたかを必ず見せる。失敗が、次の 1 回の材料になる。</p>
+        <p class="ex">紙くずが外れると、着地点に印が残り「0.7 m 手前」と出る。</p>
+      </div>
+      <div>
+        <span class="label">REPRODUCIBLE INPUT</span>
+        <h3>再現できる操作</h3>
+        <p>同じ操作なら、必ず同じ結果になる。乱数は、読める形でだけ使う。</p>
+        <p class="ex">投げる強さは、長押しではなく POWER 1〜10 の目盛りで選ぶ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="exams">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-002 / EXAMINATIONS</span>
+      <h2>5 つの検査</h2>
+      <p>検査室に入るたびに、感覚が 1 つ無効化される。検査はどれも全 5 段階。1 回でも落とせば、その検査は終わる。</p>
+    </div>
+    <div class="exams">
+
+      <article class="exam" style="--c: var(--c0)">
+        <div class="shots">
+          <figure><img src="img/suika_flash.jpg" alt="段階の始めに、部屋全体とスイカが一瞬だけ線で見える" loading="lazy"><figcaption>段階の始め：部屋が一瞬だけ見える</figcaption></figure>
+          <figure><img src="img/suika_hit.jpg" alt="暗闇の中、足音のソナーで浮かんだ赤いスイカに打撃棒を振り下ろす" loading="lazy"><figcaption>暗闇を歩き、1 回だけ振る</figcaption></figure>
+        </div>
+        <div class="exam-text">
+          <div class="exam-no"><span class="n">EXAM 00</span><span class="sense">視覚</span></div>
+          <h3>スイカ割り</h3>
+          <p class="tag">一瞬だけ見た部屋を、暗闇で組み立てる。</p>
+          <dl class="spec">
+            <dt>手がかり</dt><dd>段階の始めに一瞬だけ点く照明／歩くたびに足元から広がるソナー</dd>
+            <dt>遊び方</dt><dd>部屋を覚えて歩き、打撃棒を 1 回だけ振る。外すと、歩いた跡と「スイカは 2.9 m 先」が出る</dd>
+            <dt>上達</dt><dd>覚え方と、歩数で距離を測る歩き方</dd>
+          </dl>
+          <span class="skill">計測項目 <b>記憶</b></span>
+        </div>
+      </article>
+
+      <article class="exam" style="--c: var(--c1)">
+        <div class="shots">
+          <figure><img src="img/daruma.jpg" alt="鬼の背後のランプが「だるまさんがころんだ」の文字を 1 つずつ灯している" loading="lazy"><figcaption>ランプが 1 文字ずつ灯る</figcaption></figure>
+          <figure><img src="img/daruma_turn.jpg" alt="10 個のランプが全部灯り、鬼が振り返って頭の帯が赤く光る" loading="lazy"><figcaption>10 文字目で、鬼が振り返る</figcaption></figure>
+        </div>
+        <div class="exam-text">
+          <div class="exam-no"><span class="n">EXAM 01</span><span class="sense">聴覚</span></div>
+          <h3>だるまさんが転んだ</h3>
+          <p class="tag">音の無い部屋で、光の掛け声を読む。</p>
+          <dl class="spec">
+            <dt>手がかり</dt><dd>「だ・る・ま・さ・ん・が…」を光で唱える 10 個のランプ／振り返る前の大きな体のひねり</dd>
+            <dt>遊び方</dt><dd>振り返られる前に進み、鬼にタッチする。唱える速さは毎回変わり、途中で止まるフェイントもある</dd>
+            <dt>上達</dt><dd>あと何文字で振り返るかを読み、ぎりぎりまで進む</dd>
+          </dl>
+          <span class="skill">計測項目 <b>予兆</b></span>
+        </div>
+      </article>
+
+      <article class="exam" style="--c: var(--c2)">
+        <div class="shots">
+          <figure><img src="img/gomi_miss.jpg" alt="外れた紙くずの着地点に緑の印が残り、0.7 m 手前と表示されている" loading="lazy"><figcaption>外れたら「0.7 m 手前」</figcaption></figure>
+          <figure><img src="img/gomi_in.jpg" alt="記録を見て強さを直し、紙くずがゴミ箱に入って IN と表示される" loading="lazy"><figcaption>記録を見て直し、IN</figcaption></figure>
+        </div>
+        <div class="exam-text">
+          <div class="exam-no"><span class="n">EXAM 02</span><span class="sense">距離感</span></div>
+          <h3>ゴミ箱投げ</h3>
+          <p class="tag">ピントで測り、自分の誤差を直す。</p>
+          <dl class="spec">
+            <dt>手がかり</dt><dd>数字の無いピントの針／着地のずれと、投げの記録</dd>
+            <dt>遊び方</dt><dd>ピントを合わせ、角度（2.5° 刻み）と強さ（POWER 1〜10）を選んで投げる。3 投のうち 1 投入れれば段階クリア</dd>
+            <dt>上達</dt><dd>針の位置と強さの対応を、自分の記録から読む</dd>
+          </dl>
+          <span class="skill">計測項目 <b>較正</b></span>
+        </div>
+      </article>
+
+      <article class="exam" style="--c: var(--c3)">
+        <div class="shots">
+          <figure><img src="img/takkyu.jpg" alt="暗い部屋の卓球台。灰色の球と紫の残像が見える" loading="lazy"><figcaption>灰色の球は少し前の姿</figcaption></figure>
+          <figure><img src="img/takkyu_miss.jpg" alt="取りこぼして、球とラケットのずれが表示されている" loading="lazy"><figcaption>取りこぼすと、ずれが出る</figcaption></figure>
+        </div>
+        <div class="exam-text">
+          <div class="exam-no"><span class="n">EXAM 03</span><span class="sense">時間感覚</span></div>
+          <h3>卓球</h3>
+          <p class="tag">遅れて見える球の「今」を当てる。</p>
+          <dl class="spec">
+            <dt>手がかり</dt><dd>遅れずに鳴る打球音／今の位置を示す紫の残像</dd>
+            <dt>遊び方</dt><dd>マウスでラケットを動かし、決められた回数を続けて打ち返す。取りこぼすと「0.06 秒　早い」のように出る</dd>
+            <dt>上達</dt><dd>見える球との差を、体で覚えて先回りする</dd>
+          </dl>
+          <span class="skill">計測項目 <b>予測</b></span>
+        </div>
+      </article>
+
+      <article class="exam" style="--c: var(--c4)">
+        <div class="shots">
+          <figure><img src="img/crane_miss.jpg" alt="真上から見た部屋。アームが箱の上で止まり、8.0 cm 高いと表示されている" loading="lazy"><figcaption>高すぎると「8.0 cm 高い」</figcaption></figure>
+          <figure><img src="img/crane_catch.jpg" alt="ちょうどの高さでアームが箱をつかみ、CATCH と表示されている" loading="lazy"><figcaption>ちょうどの高さで CATCH</figcaption></figure>
+        </div>
+        <div class="exam-text">
+          <div class="exam-no"><span class="n">EXAM 04</span><span class="sense">奥行き</span></div>
+          <h3>クレーン</h3>
+          <p class="tag">影の長さから、見えない高さを測る。</p>
+          <dl class="spec">
+            <dt>手がかり</dt><dd>横から差す低い光が落とす台の影／下りるほど大きく見えるアーム</dd>
+            <dt>遊び方</dt><dd>真上の視点でアームを箱の上に合わせ、押している間に下ろし、離した高さでつかむ</dd>
+            <dt>上達</dt><dd>影から高さを読む目と、離すタイミング</dd>
+          </dl>
+          <span class="skill">計測項目 <b>推定</b></span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="flow">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-003 / PROCEDURE</span>
+      <h2>検査の進み方</h2>
+    </div>
+    <div class="flow">
+      <div class="stages" aria-label="全 5 段階。段階 3 に届けば PASS">
+        <div style="height: 34%">01</div>
+        <div style="height: 48%">02</div>
+        <div class="pass" style="height: 62%">03</div>
+        <div style="height: 78%">04</div>
+        <div style="height: 94%">05</div>
+      </div>
+      <ul>
+        <li><span>STAGES</span>全 5 段階。クリアするたびに、条件が厳しくなる</li>
+        <li><span>FAIL</span>1 回でも落とせば、その検査は終わる</li>
+        <li><span>PASS</span>段階 3 に届けば PASS。初めてでも届き、その先は上手い人だけが伸ばせる</li>
+        <li><span>RECORD</span>各検査には、前任の観測者の記録がある。超えると観測ログが開く</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="world">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-004 / WORLD</span>
+      <h2>無人の感覚検査施設</h2>
+    </div>
+    <div class="world">
+      <img src="img/hub.jpg" alt="白い待機室の通路の先に、5 つの検査室の扉が円形に並ぶアトリウム" loading="lazy">
+      <div class="body">
+        <p class="voice"><small>EXAMINER</small>「ようこそ。<br>あなたが被験者 ∅ です。」</p>
+        <p>目を覚ますと、人のいない白い待機室にいる。天井のスピーカーから、検査官の声だけが聞こえる。検査官は事務的に記録を取り続けるが、検査が進むにつれて、その声に少しずつ感情がにじみはじめる。</p>
+        <div class="log">
+          <span class="label">OBSERVATION LOG 04</span>
+          <p>「遅れて見える球の、今を当てる。<br>……私は、いつから遅れているのだろう。」</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="endings">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-005 / ENDINGS</span>
+      <h2>PASS の数で、3 つの結末</h2>
+      <p>5 つの検査を終えると、観測室へ。部屋のモニターに自分の記録が映り、席に着くと結末が進む。</p>
+    </div>
+    <div class="endings">
+      <figure>
+        <div class="img"><img src="img/end_lamps.jpg" alt="観測室で、5 つのランプが検査の色で灯っていく" loading="lazy"></div>
+        <div class="lamps"><i style="--c: var(--c0)"></i><i style="--c: var(--c1)"></i><i style="--c: var(--c2)"></i><i style="--c: var(--c3)"></i><i style="--c: var(--c4)"></i></div>
+        <span class="label">PASS 5</span><h3>種別：観測者</h3><p>5 つのランプが灯り、最終扉が開く。</p>
+      </figure>
+      <figure>
+        <div class="img"><img src="img/end_assist.jpg" alt="観測室の最終扉が、少しだけ開いて止まっている" loading="lazy"></div>
+        <div class="lamps"><i style="--c: var(--c0)"></i><i style="--c: var(--c1)"></i><i class="off"></i><i style="--c: var(--c3)"></i><i class="off"></i></div>
+        <span class="label">PASS 3–4</span><h3>種別：観測補助</h3><p>扉は少しだけ開いて、止まる。</p>
+      </figure>
+      <figure>
+        <div class="img"><p class="card">被験者ID：∅<br>種別：被験者<small>再検査を開始します</small></p></div>
+        <div class="lamps"><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i></div>
+        <span class="label">PASS 0–2</span><h3>種別：被験者</h3><p>待機室のベンチで、目を覚ます。</p>
+      </figure>
+    </div>
+    <div class="reveal">
+      <img src="img/end_view.jpg" alt="観測ユニットの視点。真上寄りから見下ろした、ぼやけて周辺の暗い待機室" loading="lazy">
+      <div>
+        <span class="label">TRUTH</span>
+        <p class="voice" style="margin-top: 8px">検査は、次の「観測者」を選ぶためのものだった。</p>
+        <p style="margin-top: 14px">最後の画面は、5 つの検査と同じ条件の視界。真上から、少し遅れて、ピントは浅く、音も無い。検査中に出ていた計測項目は、観測者の 5 つの技術だった。</p>
+        <ul>
+          <li style="--c: var(--c0)"><b>記憶</b>視覚</li>
+          <li style="--c: var(--c1)"><b>予兆</b>聴覚</li>
+          <li style="--c: var(--c2)"><b>較正</b>距離感</li>
+          <li style="--c: var(--c3)"><b>予測</b>時間感覚</li>
+          <li style="--c: var(--c4)"><b>推定</b>奥行き</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet film" id="film">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-006 / FOOTAGE</span>
+      <h2>プレイ映像</h2>
+    </div>
+    <div>
+      <video src="trailer.mp4" poster="img/poster.jpg" controls preload="metadata" playsinline></video>
+      <div class="meta"><span>REC　SZ-001　88 SEC</span><span>開発中の画面です（音声なし）</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" id="art">
+  <div class="ticks"></div>
+  <div class="wrap">
+    <div class="sheet-head">
+      <span class="label">SZ-DOC-007 / ART DIRECTION</span>
+      <h2>無機質な検査器具として、すべてを設計する</h2>
+    </div>
+    <div class="art">
+      <div>
+        <div class="swatch">
+          <div style="--s: #E8E8E4; --t: #0E0F10">E8E8E4</div>
+          <div style="--s: #B8BAB8; --t: #0E0F10">B8BAB8</div>
+          <div style="--s: #3A3C3E; --t: #E8E8E4">3A3C3E</div>
+          <div style="--s: #0E0F10; --t: #8A8D8B">0E0F10</div>
+        </div>
+        <div class="swatch acc">
+          <div style="--s: var(--c0)"></div><div style="--s: var(--c1)"></div><div style="--s: var(--c2)"></div><div style="--s: var(--c3)"></div><div style="--s: var(--c4)"></div>
+        </div>
+        <ul>
+          <li>色は 4 つの無彩色が基本。検査の色は、1 つの器具に 1 色、面積は 1 割以下</li>
+          <li>エンディングで、初めて 5 色がそろって灯る</li>
+          <li>顔や目、汚れや傷、おもちゃらしさ、ロゴを作らない</li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure><img src="img/a_OniMannequin_front34.jpg" alt="顔の無い検査用マネキン「鬼」" loading="lazy"><figcaption>鬼</figcaption></figure>
+        <figure><img src="img/a_ChantBoard_front.jpg" alt="唱え声のランプ板" loading="lazy"><figcaption>唱え声のランプ</figcaption></figure>
+        <figure><img src="img/a_TestWatermelon_product.jpg" alt="検査用スイカ" loading="lazy"><figcaption>検査用スイカ</figcaption></figure>
+        <figure><img src="img/a_TestTable_front34.jpg" alt="卓球台" loading="lazy"><figcaption>卓球台</figcaption></figure>
+        <figure><img src="img/a_ObserverUnit_front34.jpg" alt="天井の観測ユニット" loading="lazy"><figcaption>観測ユニット</figcaption></figure>
+        <figure><img src="img/a_Room_Observation_front34.jpg" alt="観測室" loading="lazy"><figcaption>観測室</figcaption></figure>
+        <figure><img src="img/a_SenseZeroFacility_Gate.jpg" alt="施設の入口" loading="lazy"><figcaption>施設の入口</figcaption></figure>
+        <figure><img src="img/a_Room_Suikawari_wire.jpg" alt="ソナーで線だけが浮かぶ暗室" loading="lazy"><figcaption>暗室</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="end">被験者ID：∅　　次の被験者を待機しています</p>
+    <p class="small">SENSE / 0　PC ブラウザ（WebGL）・キーボードとマウス。公開に向けて開発中。<br>ゲームクリエイター甲子園 2026 企画書部門 応募作品。</p>
+  </div>
+</footer>

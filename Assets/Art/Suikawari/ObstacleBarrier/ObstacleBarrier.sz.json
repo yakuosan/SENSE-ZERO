@@ -1,0 +1,80 @@
+{
+  "pipelineVersion": 1,
+  "asset": "ObstacleBarrier",
+  "category": "Suikawari",
+  "targetScene": "Game_Suikawari",
+  "purpose": "スイカ割りの障害物（衝立）",
+  "fbx": "ObstacleBarrier.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 156,
+  "materials": [
+    {
+      "name": "SZ_PlasticWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.42000000000000004,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_RubberBlack",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#141516",
+      "metallic": 0.0,
+      "smoothness": 0.12,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Body",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [],
+  "components": [],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 15:53:20"
+}

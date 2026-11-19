@@ -1,0 +1,153 @@
+{
+  "pipelineVersion": 1,
+  "asset": "ThrowStation",
+  "category": "Gomibako",
+  "targetScene": "Game_Gomibako",
+  "purpose": "ゴミ箱投げの立ち位置と紙くずのトレイ",
+  "fbx": "ThrowStation.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 1280,
+  "materials": [
+    {
+      "name": "U_ThrowStation_Plate",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.792,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_ThrowStation_Plate_BaseColor.png",
+      "metallicGlossMap": "Textures/U_ThrowStation_Plate_MetallicSmoothness.png",
+      "normalMap": "Textures/U_ThrowStation_Plate_Normal.png",
+      "occlusionMap": "Textures/U_ThrowStation_Plate_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Accent2",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#4CC38A",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_RubberBlack",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#141516",
+      "metallic": 0.0,
+      "smoothness": 0.12,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.5800000000000001,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Plate",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_TrayTop",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_TrayPost",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_ThrowOrigin",
+      "prefab": ""
+    }
+  ],
+  "components": [],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 11:43:09"
+}

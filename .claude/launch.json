@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "webgl-build",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-yakuo-Desktop-Unity--SENSE-ZERO/e421df2b-62e1-4ac0-b6ae-ace320fbcada/scratchpad/webgl && exec python3 -m http.server ${PORT:-8790}"
+      ],
+      "port": 8790
+    },
+    {
+      "name": "webgl-unityroom",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "exec python3 /private/tmp/claude-501/-Users-yakuo-Desktop-Unity--SENSE-ZERO/e421df2b-62e1-4ac0-b6ae-ace320fbcada/scratchpad/tools/gzserve.py /private/tmp/claude-501/-Users-yakuo-Desktop-Unity--SENSE-ZERO/e421df2b-62e1-4ac0-b6ae-ace320fbcada/scratchpad/webgl_ur ${PORT:-8791}"
+      ],
+      "port": 8791
+    }
+  ]
+}

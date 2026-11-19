@@ -1,0 +1,35 @@
+# ---- Unity が自動で作るもの ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE 用のファイル
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+.vs/
+.vscode/
+.idea/
+.DS_Store
+
+# 作業用のバックアップ・退避・キャプチャ
+/Backups/
+/Archive/
+/Captures/
+
+# 容量が大きいもの(GitHub の 100MB 制限を超える・素材の生データ)
+/Assets/Fonts/BIZUDGothic-Bold SDF.asset
+/Assets/Fonts/NotoSansJP-VariableFont_wght SDF.asset
+/Docs/Pitch/raw/
+/Docs/Pitch/raw2/
+/Docs/Pitch/video/
+/Tools/Blender/previews/
+*.blend1

@@ -1,0 +1,908 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Observation",
+  "category": "Ending",
+  "targetScene": "EndingScene",
+  "purpose": "エンディングの観測室",
+  "fbx": "Room_Observation.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 7576,
+  "materials": [
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PlasticBlack",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#0E0F10",
+      "metallic": 0.0,
+      "smoothness": 0.44999999999999996,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_GlassObservation",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#040506",
+      "metallic": 0.0,
+      "smoothness": 0.96,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Void",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Observation_Cove",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#F4F6F6",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 5.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Observation_Joint",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#2A2C2E",
+      "metallic": 0.0,
+      "smoothness": 0.4,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResinDark",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#2E3032",
+      "metallic": 0.0,
+      "smoothness": 0.6599999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitOff",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#1A1B1C",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#000000",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Trg_Seat_C",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Seat_0",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Seat_1",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Seat_3",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_Seat_4",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Desk_C",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Desk_0",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Desk_1",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Desk_3",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Desk_4",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Walls",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Floor",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_DomainLight_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DomainLight_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DomainLight_2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DomainLight_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DomainLight_4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_C_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_C_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DeskGlow_C",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_SeatC",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_SeatLight",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_0_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_0_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DeskGlow_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Seat0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_1_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_1_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DeskGlow_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Seat1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_3_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_3_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DeskGlow_3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Seat3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_4_0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Screen_4_1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_DeskGlow_4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Seat4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_PlayerStart",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_FinalDoor",
+      "prefab": "FinalDoor"
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    },
+    {
+      "name": "Sock_Probe",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_DomainLight_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "9"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DomainLight_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "9"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DomainLight_2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "9"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DomainLight_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "9"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DomainLight_4",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "9"
+        },
+        {
+          "key": "spotAngle",
+          "value": "70"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DeskGlow_C",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Point"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "range",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#A8BCC8"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_SeatLight",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Spot"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Realtime"
+        },
+        {
+          "key": "intensity",
+          "value": "0"
+        },
+        {
+          "key": "range",
+          "value": "8"
+        },
+        {
+          "key": "spotAngle",
+          "value": "34"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DeskGlow_0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Point"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "range",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#A8BCC8"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DeskGlow_1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Point"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "range",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#A8BCC8"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DeskGlow_3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Point"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "range",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#A8BCC8"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_DeskGlow_4",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Point"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "range",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#A8BCC8"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Trg_Seat_C",
+      "type": "EndingSeat",
+      "values": [
+        {
+          "key": "seatId",
+          "value": "C"
+        }
+      ],
+      "refs": [
+        {
+          "key": "seatPoint",
+          "target": "Sock_SeatC"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Seat_0",
+      "type": "EndingSeat",
+      "values": [
+        {
+          "key": "seatId",
+          "value": "0"
+        }
+      ],
+      "refs": [
+        {
+          "key": "seatPoint",
+          "target": "Sock_Seat0"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Seat_1",
+      "type": "EndingSeat",
+      "values": [
+        {
+          "key": "seatId",
+          "value": "1"
+        }
+      ],
+      "refs": [
+        {
+          "key": "seatPoint",
+          "target": "Sock_Seat1"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Seat_3",
+      "type": "EndingSeat",
+      "values": [
+        {
+          "key": "seatId",
+          "value": "3"
+        }
+      ],
+      "refs": [
+        {
+          "key": "seatPoint",
+          "target": "Sock_Seat3"
+        }
+      ]
+    },
+    {
+      "target": "Trg_Seat_4",
+      "type": "EndingSeat",
+      "values": [
+        {
+          "key": "seatId",
+          "value": "4"
+        }
+      ],
+      "refs": [
+        {
+          "key": "seatPoint",
+          "target": "Sock_Seat4"
+        }
+      ]
+    },
+    {
+      "target": "Sock_Probe",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "16.4,6.0,8.4"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Room_Observation",
+      "type": "EndingController",
+      "values": [],
+      "refs": [
+        {
+          "key": "portLamps",
+          "target": "PortLamp_0,PortLamp_1,PortLamp_2,PortLamp_3,PortLamp_4"
+        },
+        {
+          "key": "domainLights",
+          "target": "Sock_DomainLight_0,Sock_DomainLight_1,Sock_DomainLight_2,Sock_DomainLight_3,Sock_DomainLight_4"
+        },
+        {
+          "key": "doorLamps",
+          "target": "DomainLamp_0,DomainLamp_1,DomainLamp_2,DomainLamp_3,DomainLamp_4"
+        },
+        {
+          "key": "doorPivotL",
+          "target": "DoorPivot_L"
+        },
+        {
+          "key": "doorPivotR",
+          "target": "DoorPivot_R"
+        },
+        {
+          "key": "doorLight",
+          "target": "Sock_DoorLight"
+        },
+        {
+          "key": "seatLight",
+          "target": "Sock_SeatLight"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-19 15:20:43"
+}

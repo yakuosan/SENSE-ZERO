@@ -1,0 +1,186 @@
+{
+  "pipelineVersion": 1,
+  "asset": "OniMannequin",
+  "category": "Daruma",
+  "targetScene": "Game_Daruma",
+  "purpose": "だるまさんが転んだの鬼（検査用マネキン）",
+  "fbx": "OniMannequin.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 6070,
+  "materials": [
+    {
+      "name": "U_OniMannequin_Joint",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#4A4C4E",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitOff",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#1A1B1C",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#000000",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_OniMannequin_Body",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_OniMannequin_Body_BaseColor.png",
+      "metallicGlossMap": "Textures/U_OniMannequin_Body_MetallicSmoothness.png",
+      "normalMap": "Textures/U_OniMannequin_Body_Normal.png",
+      "occlusionMap": "Textures/U_OniMannequin_Body_AO.png",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Accent1",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#F0A030",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_OniMannequin_Shadow",
+      "library": false,
+      "surface": "transparent",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "alpha": 0.35,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Trg_Tag",
+      "shape": "capsule",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [],
+  "components": [
+    {
+      "target": "OniMannequin",
+      "type": "Rigidbody",
+      "values": [
+        {
+          "key": "isKinematic",
+          "value": "True"
+        },
+        {
+          "key": "useGravity",
+          "value": "False"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "OniMannequin",
+      "type": "DarumaEnemy",
+      "values": [],
+      "refs": [
+        {
+          "key": "neckBone",
+          "target": "Neck"
+        },
+        {
+          "key": "enemyRenderer",
+          "target": "SensorBand"
+        },
+        {
+          "key": "shadowObject",
+          "target": "ShadowDisc"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [
+    {
+      "name": "Head",
+      "parent": "Neck"
+    },
+    {
+      "name": "NeckMesh",
+      "parent": "Neck"
+    },
+    {
+      "name": "SensorBand",
+      "parent": "Neck"
+    },
+    {
+      "name": "ShadowMesh",
+      "parent": "ShadowDisc"
+    }
+  ],
+  "generatedAt": "2026-10-18 12:37:16"
+}

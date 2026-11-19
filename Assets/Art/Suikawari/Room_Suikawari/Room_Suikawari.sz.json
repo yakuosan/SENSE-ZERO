@@ -1,0 +1,192 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Suikawari",
+  "category": "Suikawari",
+  "targetScene": "Game_Suikawari",
+  "purpose": "スイカ割りの部屋（暗室）",
+  "fbx": "Room_Suikawari.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 5288,
+  "materials": [
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResinDark",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#2E3032",
+      "metallic": 0.0,
+      "smoothness": 0.6599999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Suikawari_Ceiling",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#1E1F20",
+      "metallic": 0.0,
+      "smoothness": 0.050000000000000044,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Floor",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallL",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallR",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallEntrance",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallPillars",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallBack",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_PlayerStart",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Watermelon",
+      "prefab": "TestWatermelon"
+    },
+    {
+      "name": "Sock_Obstacle0",
+      "prefab": "ObstacleCube"
+    },
+    {
+      "name": "Sock_Obstacle1",
+      "prefab": "ObstaclePillar"
+    },
+    {
+      "name": "Sock_Obstacle2",
+      "prefab": "ObstacleBarrier"
+    },
+    {
+      "name": "Sock_Obstacle3",
+      "prefab": "ObstacleCube"
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    }
+  ],
+  "components": [
+    {
+      "target": "Room_Suikawari",
+      "type": "SonarRevealController",
+      "values": [],
+      "refs": []
+    },
+    {
+      "target": "Room_Suikawari",
+      "type": "SuikawariController",
+      "values": [],
+      "refs": [
+        {
+          "key": "playerStartPos",
+          "target": "Sock_PlayerStart"
+        },
+        {
+          "key": "watermelonPivot",
+          "target": "Watermelon"
+        },
+        {
+          "key": "sonarReveal",
+          "target": "Room_Suikawari"
+        },
+        {
+          "key": "obstacleObjects",
+          "target": "Obstacle0,Obstacle1,Obstacle2,Obstacle3"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 15:55:20"
+}

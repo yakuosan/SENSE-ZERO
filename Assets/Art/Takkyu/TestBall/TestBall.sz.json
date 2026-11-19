@@ -1,0 +1,86 @@
+{
+  "pipelineVersion": 1,
+  "asset": "TestBall",
+  "category": "Takkyu",
+  "targetScene": "Game_Takkyu",
+  "purpose": "卓球の球（物理演算）",
+  "fbx": "TestBall.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 128,
+  "materials": [
+    {
+      "name": "SZ_PlasticWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.42000000000000004,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_TestBall_Seam",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Ball",
+      "shape": "sphere",
+      "trigger": false,
+      "tag": "Ball",
+      "layer": ""
+    }
+  ],
+  "sockets": [],
+  "components": [
+    {
+      "target": "TestBall",
+      "type": "Rigidbody",
+      "values": [
+        {
+          "key": "mass",
+          "value": "0.0027"
+        },
+        {
+          "key": "drag",
+          "value": "0.1"
+        },
+        {
+          "key": "collisionDetectionMode",
+          "value": "ContinuousDynamic"
+        },
+        {
+          "key": "interpolation",
+          "value": "Interpolate"
+        }
+      ],
+      "refs": []
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 16:36:46"
+}

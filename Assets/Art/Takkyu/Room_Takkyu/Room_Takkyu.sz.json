@@ -1,0 +1,397 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Takkyu",
+  "category": "Takkyu",
+  "targetScene": "Game_Takkyu",
+  "purpose": "卓球の部屋（ストロボ室）",
+  "fbx": "Room_Takkyu.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 2184,
+  "materials": [
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResinDark",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#2E3032",
+      "metallic": 0.0,
+      "smoothness": 0.6599999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResin",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#A9ABA9",
+      "metallic": 0.0,
+      "smoothness": 0.7,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitSignal",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#202224",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 3.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PlasticBlack",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#0E0F10",
+      "metallic": 0.0,
+      "smoothness": 0.44999999999999996,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Accent3",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#8A5CF5",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Floor",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Trg_BallBounds",
+      "shape": "box",
+      "trigger": true,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_CeilingLight0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Table",
+      "prefab": "TestTable"
+    },
+    {
+      "name": "Sock_ServeMachine",
+      "prefab": "ServeMachine"
+    },
+    {
+      "name": "Sock_CameraMount",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Racket",
+      "prefab": "TestPaddle"
+    },
+    {
+      "name": "Sock_Ball",
+      "prefab": "TestBall"
+    },
+    {
+      "name": "Sock_BallGhost",
+      "prefab": "TestBallGhost"
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    },
+    {
+      "name": "Sock_Probe",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_CeilingLight0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.2,1.2"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.2,1.2"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.2,1.2"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "1.2,1.2"
+        },
+        {
+          "key": "intensity",
+          "value": "1.2"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Probe",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "8.0,3.2,10.0"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Trg_BallBounds",
+      "type": "BallBoundsChecker",
+      "values": [],
+      "refs": []
+    },
+    {
+      "target": "Room_Takkyu",
+      "type": "StrobeController",
+      "values": [],
+      "refs": []
+    },
+    {
+      "target": "Room_Takkyu",
+      "type": "TakkyuController",
+      "values": [],
+      "refs": [
+        {
+          "key": "strobe",
+          "target": "Room_Takkyu"
+        },
+        {
+          "key": "racket",
+          "target": "Racket"
+        },
+        {
+          "key": "ballRb",
+          "target": "Ball"
+        },
+        {
+          "key": "ballGhost",
+          "target": "BallGhost"
+        },
+        {
+          "key": "ballSpawnPoint",
+          "target": "Sock_BallSpawn"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 16:37:55"
+}

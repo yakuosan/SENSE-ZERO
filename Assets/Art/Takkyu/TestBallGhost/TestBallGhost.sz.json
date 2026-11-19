@@ -1,0 +1,36 @@
+{
+  "pipelineVersion": 1,
+  "asset": "TestBallGhost",
+  "category": "Takkyu",
+  "targetScene": "Game_Takkyu",
+  "purpose": "卓球の球の残像",
+  "fbx": "TestBallGhost.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 80,
+  "materials": [
+    {
+      "name": "U_TestBallGhost_Body",
+      "library": false,
+      "surface": "transparent",
+      "baseColor": "#8A5CF5",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 0.4,
+      "emissionColor": "#8A5CF5",
+      "emissionIntensity": 1.5,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [],
+  "sockets": [],
+  "components": [],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 16:36:56"
+}

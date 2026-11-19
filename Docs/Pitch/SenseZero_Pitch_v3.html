@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>SENSE / 0 企画書</title>
+<style>
+@font-face { font-family: "JP"; src: url("../../Assets/Fonts/NotoSansJP-VariableFont_wght.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Logo"; src: url("../../Assets/Fonts/IBMPlexMono/IBMPlexMono-Regular.ttf"); }
+/* 2026-11-02 v3.2：色分けをやめて白黒だけ。見出しは明朝、注記は小さなゴシック。
+   v3.1：情報量は v3 のまま。語り口は検査官のように淡々と、書体は細めのゴシック、装飾は細い線と検査の色だけ */
+:root {
+  --bg: #111214; --panel: #1A1C1F; --ink: #ECECE8; --sub: #9A9D9B; --line: #2E3134;
+  /* 検査の色は、くすませて小さな所にだけ使う（感覚の名前と、その横の短い線） */
+  --c0: #C46A60; --c1: #C9A066; --c2: #74AE90; --c3: #9787C4; --c4: #7393C8;
+  --acc: #ECECE8; --tint: var(--sub);
+  --mincho: "Hiragino Mincho ProN", "ヒラギノ明朝 ProN", "Yu Mincho", serif;
+  --goth: "Hiragino Sans", "ヒラギノ角ゴシック", "JP", sans-serif;
+}
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #444; }
+body { font-family: var(--goth); font-weight: 300; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 1280px; height: 720px; position: relative; overflow: hidden; background: var(--bg); break-after: page; }
+@media screen { .page { margin: 20px auto; } }
+
+.h { position: absolute; left: 56px; top: 40px; right: 56px; font-family: var(--mincho); font-weight: 300; font-size: 38px; line-height: 1.4; letter-spacing: .08em; }
+.h em { font-style: normal; }
+.h:has(.tag) { top: 24px; }   /* 感覚の名前を上に載せたページは、見出しを少し上げて画面と離す */
+.h .tag { display: flex; align-items: center; gap: 10px; font-family: var(--goth); font-size: 13px; font-weight: 400; letter-spacing: .3em; color: var(--tint); margin-bottom: 6px; }
+.h .tag::before { content: ""; width: 22px; height: 2px; background: var(--tint); }
+.punch { position: absolute; left: 56px; right: 56px; bottom: 0; height: 74px; border-top: 1px solid var(--line); color: var(--ink); display: flex; align-items: center; justify-content: center; font-family: var(--mincho); font-weight: 300; font-size: 22px; letter-spacing: .16em; }
+
+.shot { position: absolute; overflow: hidden; background: #000; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.call { position: absolute; background: rgba(8,9,10,.82); color: var(--ink); font-weight: 300; font-size: 16px; line-height: 1.4; letter-spacing: .1em; padding: 6px 14px; white-space: nowrap; z-index: 2; }
+.call b { font-weight: 600; }
+.call.big { font-size: 19px; }
+.arrow { font-weight: 200; font-size: 40px; color: var(--sub); }
+.num { position: absolute; font-family: "Logo", monospace; font-size: 13px; letter-spacing: .2em; color: var(--sub); z-index: 3; }
+
+.cover .bgimg { position: absolute; left: 520px; top: 0; width: 760px; height: 720px; object-fit: cover; filter: brightness(.8); }
+.cover .fade { position: absolute; inset: 0; background: linear-gradient(90deg, var(--bg) 0%, var(--bg) 42%, rgba(17,18,20,0) 64%); }
+.logo { font-family: "Logo", monospace; font-weight: 400; letter-spacing: .04em; }
+.cover .logo { position: absolute; left: 70px; top: 180px; font-size: 92px; line-height: 1; }
+.cover .catch { position: absolute; left: 72px; top: 318px; font-family: var(--mincho); font-weight: 300; font-size: 38px; line-height: 1.75; letter-spacing: .14em; }
+.cover .sub { position: absolute; left: 74px; top: 470px; font-size: 18px; color: var(--sub); letter-spacing: .14em; }
+.dots { position: absolute; left: 76px; top: 300px; display: flex; gap: 12px; }
+.dots { display: none !important; }
+.badges { position: absolute; left: 72px; bottom: 60px; display: flex; gap: 10px; }
+.badge { border: 1px solid var(--line); padding: 5px 14px; font-weight: 400; font-size: 15px; letter-spacing: .1em; color: var(--ink); }
+
+.five { position: absolute; left: 56px; right: 56px; top: 136px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.five .card { background: var(--panel); }
+.five .card img { width: 100%; height: 280px; object-fit: cover; display: block; }
+.five .card .t { padding: 16px 16px 20px; min-height: 196px; }
+.five .card { border-top: 2px solid var(--c); }
+.five .card .lost { display: inline-block; font-weight: 400; font-size: 13px; letter-spacing: .3em; color: var(--c); }
+.five .card .name { font-family: var(--mincho); font-weight: 300; font-size: 25px; margin-top: 10px; line-height: 1.35; letter-spacing: .06em; }
+.five .card .how { font-weight: 300; font-size: 16px; color: var(--sub); margin-top: 8px; line-height: 1.6; }
+
+.split { position: absolute; left: 56px; right: 56px; top: 150px; display: grid; grid-template-columns: 1fr 64px 1fr; align-items: center; }
+.box { padding: 34px 36px; background: var(--panel); min-height: 420px; }
+.box.hot { background: #22252A; }
+.box .k { font-weight: 400; font-size: 15px; letter-spacing: .2em; color: var(--sub); }
+.box .v { font-family: var(--mincho); font-weight: 300; font-size: 34px; line-height: 1.6; margin-top: 16px; letter-spacing: .06em; }
+.box ul { list-style: none; margin-top: 34px; display: grid; gap: 14px; font-weight: 300; font-size: 22px; color: var(--sub); letter-spacing: .04em; }
+.box li { padding-left: 18px; border-left: 1px solid var(--line); }
+.box.hot li { border-left-color: var(--sub); color: var(--ink); }
+
+.fb { position: absolute; left: 56px; right: 56px; top: 150px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.fb .tile { overflow: hidden; background: #000; position: relative; height: 390px; }
+.fb .tile img { width: 100%; height: 100%; object-fit: cover; transform: scale(var(--z, 1.9)); transform-origin: var(--o, 50% 66%); }
+.fb .tile .lab { position: absolute; left: 12px; top: 12px; color: var(--c); background: rgba(8,9,10,.82); font-weight: 300; font-size: 13px; letter-spacing: .2em; padding: 3px 10px; }
+.fb .cap { font-family: var(--mincho); font-weight: 300; font-size: 24px; margin-top: 14px; text-align: center; letter-spacing: .08em; }
+
+.steps { position: absolute; left: 90px; right: 90px; top: 200px; display: flex; align-items: flex-end; gap: 16px; height: 320px; }
+.steps div { flex: 1; background: #26292C; display: flex; align-items: flex-start; justify-content: center; padding-top: 14px; font-family: "Logo", monospace; font-size: 22px; color: var(--sub); position: relative; }
+.steps div.p { background: var(--ink); color: #111214; }
+.steps div.p::before { content: "PASS"; position: absolute; top: -34px; font-size: 13px; letter-spacing: .3em; color: var(--sub); }
+.steps div.x { background: #31353A; color: var(--ink); }
+.foot3 { position: absolute; left: 90px; right: 90px; top: 548px; display: flex; justify-content: space-between; font-weight: 300; font-size: 22px; color: var(--ink); letter-spacing: .06em; }
+
+.end .logo { position: absolute; left: 0; right: 0; top: 250px; text-align: center; font-size: 84px; }
+.end .catch { position: absolute; left: 0; right: 0; top: 380px; text-align: center; font-family: var(--mincho); font-weight: 300; font-size: 26px; letter-spacing: .2em; color: var(--sub); }
+.end .dots { left: 50%; transform: translateX(-50%); top: 222px; }
+.pn { position: absolute; right: 22px; bottom: 14px; font-family: "Logo", monospace; font-size: 12px; color: #5d605e; z-index: 4; }
+.chips { position: absolute; left: 56px; right: 56px; top: 540px; display: flex; gap: 14px; justify-content: center; font-weight: 300; font-size: 20px; letter-spacing: .06em; }
+.chips span { border: 1px solid var(--line); padding: 8px 22px; }
+.chips em { font-style: normal; }
+</style>
+</head>
+<body>
+
+<section class="page cover">
+  <img class="bgimg" src="v3img/cover.jpg">
+  <div class="fade"></div>
+  <div class="logo">SENSE / 0</div>
+  <div class="dots"><i style="background:var(--c0)"></i><i style="background:var(--c1)"></i><i style="background:var(--c2)"></i><i style="background:var(--c3)"></i><i style="background:var(--c4)"></i></div>
+  <div class="catch">感覚を、<br>ひとつずつ預かります。</div>
+  <div class="sub">5 つの遊びで行う、感覚の検査。</div>
+  <div class="badges"><span class="badge">一人称 感覚剥奪アクション</span><span class="badge">PC ブラウザ</span><span class="badge">1 人用</span></div>
+</section>
+
+<section class="page" style="--acc: var(--c1)">
+  <div class="h">よく知る遊びも、<em>感覚がひとつ欠ける</em>と、別の遊びになる。</div>
+  <div class="split">
+    <div class="box">
+      <div class="k">ふつうの遊び</div>
+      <div class="v">スイカ割り。<br>だるまさんが転んだ。卓球。</div>
+      <ul><li>ルールは、誰もが知っている</li><li>説明は、ほとんど要らない</li></ul>
+    </div>
+    <div class="arrow" style="text-align: center">→</div>
+    <div class="box hot">
+      <div class="k">検査室では</div>
+      <div class="v">見えない。聞こえない。<br>距離がわからない。</div>
+      <ul><li>ルールは、同じ</li><li>ただ、感覚がひとつ足りない</li></ul>
+    </div>
+  </div>
+  <div class="punch">欠けた感覚の代わりに、別の手がかりを読む。</div>
+  <div class="pn">02</div>
+</section>
+
+<section class="page">
+  <div class="h">5 つの検査。入るたびに、<em>感覚がひとつ消える。</em></div>
+  <div class="five">
+    <div class="card" style="--c: var(--c0)"><img src="v3img/s3.jpg"><div class="t"><span class="lost">視覚</span><div class="name">スイカ割り</div><div class="how">暗闇で、スイカを叩く</div></div></div>
+    <div class="card" style="--c: var(--c1)"><img src="v3img/d2.jpg"><div class="t"><span class="lost">聴覚</span><div class="name">だるまさんが<br>転んだ</div><div class="how">光の掛け声を読む</div></div></div>
+    <div class="card" style="--c: var(--c2)"><img src="v3img/g1.jpg"><div class="t"><span class="lost">距離感</span><div class="name">ゴミ箱投げ</div><div class="how">ぼやけた先へ、投げ入れる</div></div></div>
+    <div class="card" style="--c: var(--c3)"><img src="v3img/t1.jpg"><div class="t"><span class="lost">時間感覚</span><div class="name">卓球</div><div class="how">遅れて見える球を、打ち返す</div></div></div>
+    <div class="card" style="--c: var(--c4)"><img src="v3img/c1.jpg"><div class="t"><span class="lost">奥行き</span><div class="name">クレーン</div><div class="how">影から、高さを測る</div></div></div>
+  </div>
+  <div class="punch">検査ごとに、奪われる感覚が変わる。</div>
+  <div class="pn">03</div>
+</section>
+
+<section class="page" style="--acc: var(--c0)">
+  <div class="h"><span class="tag" style="--tint: var(--c0)">視覚</span>暗闇で、<em>スイカを割る。</em></div>
+  <div class="shot" style="left: 56px; top: 124px; width: 780px; height: 439px"><img src="v3img/s3.jpg"></div>
+  <div class="shot" style="left: 856px; top: 124px; width: 368px; height: 207px"><img src="v3img/s1.jpg"></div>
+  <div class="shot" style="left: 856px; top: 356px; width: 368px; height: 207px"><img src="v3img/s2.jpg"></div>
+  <div class="call big" style="left: 76px; top: 500px">足音のソナーで、<b>スイカの輪郭</b>が浮かぶ</div>
+  <div class="call" style="left: 870px; top: 284px">最初の <b>2 秒だけ</b>、部屋が見える</div>
+  <div class="call" style="left: 870px; top: 516px">あとは、<b>暗闇</b>の中を歩く</div>
+  <div class="punch">外れると「スイカは 2.9 m 先」と記録される。</div>
+  <div class="pn">04</div>
+</section>
+
+<section class="page" style="--acc: var(--c1)">
+  <div class="h"><span class="tag" style="--tint: var(--c1)">聴覚</span>音の無い部屋で、<em>鬼の掛け声を読む。</em></div>
+  <div class="shot" style="left: 56px; top: 124px; width: 780px; height: 439px"><img src="v3img/d2.jpg"></div>
+  <div class="shot" style="left: 856px; top: 124px; width: 368px; height: 207px"><img src="v3img/d1.jpg"></div>
+  <div class="shot" style="left: 856px; top: 356px; width: 368px; height: 207px"><img src="v3img/d3.jpg" style="object-position: 50% 40%"></div>
+  <div class="call big" style="left: 76px; top: 500px">「だ・る・ま・さ・ん・が…」が、<b>光で</b>灯る</div>
+  <div class="call" style="left: 870px; top: 284px">灯る速さは、<b>毎回ちがう</b></div>
+  <div class="call" style="left: 870px; top: 516px">10 個目で、鬼が<b>振り返る</b></div>
+  <div class="punch">あと何文字で振り返るかを、光から読む。</div>
+  <div class="pn">05</div>
+</section>
+
+<section class="page" style="--acc: var(--c2)">
+  <div class="h"><span class="tag" style="--tint: var(--c2)">距離感</span>ぼやけた視界の先へ、<em>紙くずを投げ入れる。</em></div>
+  <div class="num" style="left: 56px; top: 116px">01</div>
+  <div class="shot" style="left: 56px; top: 136px; width: 370px; height: 300px"><img src="v3img/g1.jpg"></div>
+  <div class="call" style="left: 70px; top: 384px">ピントを回して、<b>距離を測る</b></div>
+  <div class="num" style="left: 462px; top: 116px">02</div>
+  <div class="shot" style="left: 462px; top: 136px; width: 370px; height: 300px"><img src="v3img/g2.jpg"></div>
+  <div class="call" style="left: 476px; top: 384px">外れると<b>「0.7 m 手前」</b></div>
+  <div class="num" style="left: 868px; top: 116px">03</div>
+  <div class="shot" style="left: 868px; top: 136px; width: 356px; height: 300px"><img src="v3img/g3.jpg"></div>
+  <div class="call" style="left: 882px; top: 384px">強さを直して、<b>IN</b></div>
+  <div class="chips"><span>角度　<em>2.5° 刻み</em></span><span>強さ　<em>1〜10</em></span><span>乱数は、<em>使わない</em></span></div>
+  <div class="punch">同じ投げ方なら、必ず同じ所へ落ちる。</div>
+  <div class="pn">06</div>
+</section>
+
+<section class="page" style="--acc: var(--c3)">
+  <div class="h"><span class="tag" style="--tint: var(--c3)">時間感覚</span>遅れて見える球を、<em>打ち返す。</em></div>
+  <div class="shot" style="left: 56px; top: 124px; width: 780px; height: 439px"><img src="v3img/t1.jpg"></div>
+  <div class="shot" style="left: 856px; top: 124px; width: 368px; height: 207px"><img src="v3img/t2.jpg" style="object-position: 50% 60%"></div>
+  <div class="shot" style="left: 856px; top: 356px; width: 368px; height: 207px"><img src="v3img/t3.jpg" style="object-position: 50% 75%"></div>
+  <div class="call big" style="left: 76px; top: 446px">灰色の球は、<b>少し前</b>の姿</div>
+  <div class="call big" style="left: 76px; top: 500px">紫の残像が、<b>今</b>の位置</div>
+  <div class="call" style="left: 870px; top: 284px">空振りすると、<b>ずれ</b>を表示</div>
+  <div class="call" style="left: 870px; top: 516px">3 回続けて、<b>CLEAR</b></div>
+  <div class="punch">見えている球ではなく、今の球を予測する。</div>
+  <div class="pn">07</div>
+</section>
+
+<section class="page" style="--acc: var(--c4)">
+  <div class="h"><span class="tag" style="--tint: var(--c4)">奥行き</span>真上から、<em>ちょうどの高さでつかむ。</em></div>
+  <div class="shot" style="left: 56px; top: 124px; width: 780px; height: 439px"><img src="v3img/c2.jpg"></div>
+  <div class="shot" style="left: 856px; top: 124px; width: 368px; height: 207px"><img src="v3img/c1.jpg"></div>
+  <div class="shot" style="left: 856px; top: 356px; width: 368px; height: 207px"><img src="v3img/c3.jpg"></div>
+  <div class="call big" style="left: 76px; top: 500px">離すのが早いと<b>「8.0 cm 高い」</b></div>
+  <div class="call" style="left: 870px; top: 284px">真上からは、<b>高さが見えない</b></div>
+  <div class="call" style="left: 870px; top: 516px">ちょうどの高さで、<b>CATCH</b></div>
+  <div class="punch">手がかりは、台の影の長さ。</div>
+  <div class="pn">08</div>
+</section>
+
+<section class="page" style="--acc: var(--c1)">
+  <div class="h">外れるたびに、<em>ずれが記録される。</em></div>
+  <div class="fb">
+    <div><div class="tile" style="--c: var(--c2)"><img src="v3img/g2.jpg"><span class="lab">ゴミ箱投げ</span></div><div class="cap">「0.7 m 手前」</div></div>
+    <div><div class="tile" style="--c: var(--c4); --o: 50% 50%"><img src="v3img/c2.jpg"><span class="lab">クレーン</span></div><div class="cap">「8.0 cm 高い」</div></div>
+    <div><div class="tile" style="--c: var(--c3); --o: 50% 64%; --z: 2.0"><img src="v3img/t2.jpg"><span class="lab">卓球</span></div><div class="cap">「ラケットの 0.17 m 右」</div></div>
+  </div>
+  <div class="punch">失敗が、次の 1 回の手がかりになる。</div>
+  <div class="pn">09</div>
+</section>
+
+<section class="page" style="--acc: var(--c2)">
+  <div class="h">全 5 段階。<em>1 回落とすと、検査は終わる。</em></div>
+  <div class="steps">
+    <div style="height: 34%">01</div><div style="height: 48%">02</div><div class="p" style="height: 62%">03</div><div class="x" style="height: 78%">04</div><div class="x" style="height: 94%">05</div>
+  </div>
+  <div class="call" style="left: 830px; top: 140px">ここから先は、<b>上級者の領域</b></div>
+  <div class="foot3"><span>はじめてでも PASS できる</span><span>1 回の検査は数分</span><span>前任者の記録が残っている</span></div>
+  <div class="punch">短い検査を、何度でも受け直せる。</div>
+  <div class="pn">10</div>
+</section>
+
+<section class="page" style="--acc: var(--c1)">
+  <div class="h">この検査の、<em>本当の目的は。</em></div>
+  <div class="shot" style="left: 56px; top: 124px; width: 576px; height: 420px"><img src="v3img/hub.jpg"></div>
+  <div class="call big" style="left: 76px; top: 478px">聞こえるのは、<b>検査官の声</b>だけ</div>
+  <div class="shot" style="left: 648px; top: 124px; width: 576px; height: 420px"><img src="v3img/e1.jpg"></div>
+  <div class="call big" style="left: 668px; top: 478px">5 つ PASS すると、<b>扉が開く</b></div>
+  <div class="punch">PASS の数で、結末は 3 つに分かれる。</div>
+  <div class="pn">11</div>
+</section>
+
+<section class="page end">
+  <div class="dots"><i style="background:var(--c0)"></i><i style="background:var(--c1)"></i><i style="background:var(--c2)"></i><i style="background:var(--c3)"></i><i style="background:var(--c4)"></i></div>
+  <div class="logo">SENSE / 0</div>
+  <div class="catch">あなたの感覚を、検査します。</div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/TitleScene.unity
+    guid: cdfcaa83c9e2435e8be8ab2851849bcb
+  - enabled: 1
+    path: Assets/Scenes/HubScene.unity
+    guid: 2ad9835f7c8e4730b3a2bb5afb3af64e
+  - enabled: 1
+    path: Assets/Scenes/Game_Suikawari.unity
+    guid: abbb6f09e92b4992a3daf3c1c97ba217
+  - enabled: 1
+    path: Assets/Scenes/Game_Daruma.unity
+    guid: c00f5642cd1d45eda80f379367e3e179
+  - enabled: 1
+    path: Assets/Scenes/Game_Gomibako.unity
+    guid: b09c1ffa91974b60b22628092ecfa6d3
+  - enabled: 1
+    path: Assets/Scenes/Game_Takkyu.unity
+    guid: 0e067064db7c49c482d28630fe325c50
+  - enabled: 1
+    path: Assets/Scenes/Game_Wanage.unity
+    guid: deb117494ed546f38925cb16d82b1562
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 9746e3d038ff4d73b46961287db93241
+  m_configObjects: {}

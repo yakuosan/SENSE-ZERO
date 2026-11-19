@@ -1,0 +1,467 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Daruma",
+  "category": "Daruma",
+  "targetScene": "Game_Daruma",
+  "purpose": "ダルマの部屋（無響ホール）",
+  "fbx": "Room_Daruma.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 7964,
+  "materials": [
+    {
+      "name": "SZ_FloorResin",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#A9ABA9",
+      "metallic": 0.0,
+      "smoothness": 0.7,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.5800000000000001,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_AcousticFoam",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#9C9E9C",
+      "metallic": 0.0,
+      "smoothness": 0.050000000000000044,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Void",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_GlassObservation",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#040506",
+      "metallic": 0.0,
+      "smoothness": 0.96,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Accent1",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#F0A030",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#F4F6F6",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 4.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Floor",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Ceiling",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallL",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallR",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallBack",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallEntrance",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Stage",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_CeilingLight0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_CeilingLight4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_PlayerStart",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Markers",
+      "prefab": "DarumaFieldMarkers"
+    },
+    {
+      "name": "Sock_Oni",
+      "prefab": "OniMannequin"
+    },
+    {
+      "name": "Sock_ChantBoard",
+      "prefab": "ChantBoard"
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    },
+    {
+      "name": "Sock_Probe",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_CeilingLight0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "0.1,26.0"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "0.1,26.0"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "0.1,26.0"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "0.1,26.0"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_CeilingLight4",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "0.1,26.0"
+        },
+        {
+          "key": "intensity",
+          "value": "3.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Probe",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "10.0,6.0,28.0"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Room_Daruma",
+      "type": "DarumaController",
+      "values": [],
+      "refs": [
+        {
+          "key": "enemy",
+          "target": "Oni"
+        },
+        {
+          "key": "playerStart",
+          "target": "Sock_PlayerStart"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-19 23:42:41"
+}

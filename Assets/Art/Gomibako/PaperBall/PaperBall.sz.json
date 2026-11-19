@@ -1,0 +1,74 @@
+{
+  "pipelineVersion": 1,
+  "asset": "PaperBall",
+  "category": "Gomibako",
+  "targetScene": "Game_Gomibako",
+  "purpose": "ゴミ箱投げで投げる紙くず",
+  "fbx": "PaperBall.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 320,
+  "materials": [
+    {
+      "name": "U_PaperBall_Paper",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 1.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "Textures/U_PaperBall_Paper_BaseColor.png",
+      "metallicGlossMap": "Textures/U_PaperBall_Paper_MetallicSmoothness.png",
+      "normalMap": "Textures/U_PaperBall_Paper_Normal.png",
+      "occlusionMap": "Textures/U_PaperBall_Paper_AO.png",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Ball",
+      "shape": "sphere",
+      "trigger": false,
+      "tag": "Ball",
+      "layer": ""
+    }
+  ],
+  "sockets": [],
+  "components": [
+    {
+      "target": "PaperBall",
+      "type": "Rigidbody",
+      "values": [
+        {
+          "key": "mass",
+          "value": "0.02"
+        },
+        {
+          "key": "drag",
+          "value": "0.4"
+        },
+        {
+          "key": "angularDrag",
+          "value": "0.2"
+        },
+        {
+          "key": "collisionDetectionMode",
+          "value": "ContinuousDynamic"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "PaperBall",
+      "type": "PaperBall",
+      "values": [],
+      "refs": []
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 11:51:47"
+}

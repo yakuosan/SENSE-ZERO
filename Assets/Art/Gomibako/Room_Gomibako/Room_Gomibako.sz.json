@@ -1,0 +1,647 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Gomibako",
+  "category": "Gomibako",
+  "targetScene": "Game_Gomibako",
+  "purpose": "ゴミ箱投げの部屋（奥行きギャラリー）",
+  "fbx": "Room_Gomibako.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 8224,
+  "materials": [
+    {
+      "name": "SZ_FloorResin",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#A9ABA9",
+      "metallic": 0.0,
+      "smoothness": 0.7,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#E8E8E4",
+      "metallic": 0.0,
+      "smoothness": 0.5800000000000001,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Gomibako_BackWall",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#141516",
+      "metallic": 0.0,
+      "smoothness": 0.30000000000000004,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitWhite",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#F4F6F6",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFFFFF",
+      "emissionIntensity": 4.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Gomibako_FloorLine",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Accent2",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#4CC38A",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_Void",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#000000",
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_GlassObservation",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#040506",
+      "metallic": 0.0,
+      "smoothness": 0.96,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Floor",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Ceiling",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallL",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallR",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallEntrance",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_WallBack",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Pillars",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    },
+    {
+      "name": "Col_Beams",
+      "shape": "mesh",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_BeamLight0",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight1",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight2",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight3",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight4",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight5",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight6",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight7",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight8",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_BeamLight9",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_PlayerStart",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_ThrowStation",
+      "prefab": "ThrowStation"
+    },
+    {
+      "name": "Sock_Trashcan",
+      "prefab": "TestBin"
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    },
+    {
+      "name": "Sock_Probe",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_BeamLight0",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight1",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight2",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight3",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight4",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight5",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight6",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight7",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight8",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_BeamLight9",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Rectangle"
+        },
+        {
+          "key": "lightmapBakeType",
+          "value": "Baked"
+        },
+        {
+          "key": "areaSize",
+          "value": "8,0.06"
+        },
+        {
+          "key": "intensity",
+          "value": "4.0"
+        },
+        {
+          "key": "color",
+          "value": "#FFFFFF"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Probe",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "10.0,4.5,22.0"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Room_Gomibako",
+      "type": "GomibakoController",
+      "values": [],
+      "refs": [
+        {
+          "key": "trashcanTransform",
+          "target": "Trashcan"
+        },
+        {
+          "key": "paperBallPrefab",
+          "target": "prefab:PaperBall"
+        },
+        {
+          "key": "throwOrigin",
+          "target": "Sock_ThrowOrigin"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-18 12:04:40"
+}

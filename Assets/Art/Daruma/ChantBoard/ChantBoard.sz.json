@@ -1,0 +1,102 @@
+{
+  "pipelineVersion": 1,
+  "asset": "ChantBoard",
+  "category": "Daruma",
+  "targetScene": "Game_Daruma",
+  "purpose": "ダルマの唱え声のランプ（音の代わりに光で唱える）",
+  "fbx": "ChantBoard.fbx",
+  "isStatic": false,
+  "generateLightmapUVs": false,
+  "triangles": 2766,
+  "materials": [
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_EmitOff",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#1A1B1C",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#000000",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": true,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_SteelBrushed",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#C9CBCC",
+      "metallic": 1.0,
+      "smoothness": 0.6799999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [],
+  "sockets": [],
+  "components": [
+    {
+      "target": "ChantBoard",
+      "type": "ChantBoard",
+      "values": [],
+      "refs": [
+        {
+          "key": "lamps",
+          "target": "ChantLamp_0,ChantLamp_1,ChantLamp_2,ChantLamp_3,ChantLamp_4,ChantLamp_5,ChantLamp_6,ChantLamp_7,ChantLamp_8,ChantLamp_9"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-19 23:42:12"
+}

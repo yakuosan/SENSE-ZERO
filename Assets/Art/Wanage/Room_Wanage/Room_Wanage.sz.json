@@ -1,0 +1,237 @@
+{
+  "pipelineVersion": 1,
+  "asset": "Room_Wanage",
+  "category": "Wanage",
+  "targetScene": "Game_Wanage",
+  "purpose": "輪投げの部屋（俯瞰室）",
+  "fbx": "Room_Wanage.fbx",
+  "isStatic": true,
+  "generateLightmapUVs": true,
+  "triangles": 2792,
+  "materials": [
+    {
+      "name": "SZ_PaintDarkGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3A3C3E",
+      "metallic": 0.0,
+      "smoothness": 0.52,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_FloorResinDark",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#2E3032",
+      "metallic": 0.0,
+      "smoothness": 0.6599999999999999,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "U_Room_Wanage_SlitGlow",
+      "library": false,
+      "surface": "opaque",
+      "baseColor": "#FFF6EA",
+      "metallic": 0.0,
+      "smoothness": 0.5,
+      "alpha": 1.0,
+      "emissionColor": "#FFF6EA",
+      "emissionIntensity": 10.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_AccentEmit4",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#3D7FF0",
+      "metallic": 0.0,
+      "smoothness": 0.6,
+      "alpha": 1.0,
+      "emissionColor": "#3D7FF0",
+      "emissionIntensity": 3.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_GlassObservation",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#040506",
+      "metallic": 0.0,
+      "smoothness": 0.96,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    },
+    {
+      "name": "SZ_PaintLightGrey",
+      "library": true,
+      "surface": "opaque",
+      "baseColor": "#B8BAB8",
+      "metallic": 0.0,
+      "smoothness": 0.55,
+      "alpha": 1.0,
+      "emissionColor": "",
+      "emissionIntensity": 0.0,
+      "emissionControlledByScript": false,
+      "doubleSided": false,
+      "baseMap": "",
+      "metallicGlossMap": "",
+      "normalMap": "",
+      "occlusionMap": "",
+      "emissionMap": ""
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Col_Floor",
+      "shape": "box",
+      "trigger": false,
+      "tag": "",
+      "layer": ""
+    }
+  ],
+  "sockets": [
+    {
+      "name": "Sock_Sun",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_WanageFloor",
+      "prefab": "WanageFloor"
+    },
+    {
+      "name": "Sock_Pole0",
+      "prefab": "RingPole"
+    },
+    {
+      "name": "Sock_Pole1",
+      "prefab": "RingPole"
+    },
+    {
+      "name": "Sock_Pole2",
+      "prefab": "RingPole"
+    },
+    {
+      "name": "Sock_TopCameraMount",
+      "prefab": ""
+    },
+    {
+      "name": "Sock_Observer",
+      "prefab": "ObserverUnit"
+    },
+    {
+      "name": "Sock_Probe",
+      "prefab": ""
+    }
+  ],
+  "components": [
+    {
+      "target": "Sock_Sun",
+      "type": "Light",
+      "values": [
+        {
+          "key": "type",
+          "value": "Directional"
+        },
+        {
+          "key": "intensity",
+          "value": "1.6"
+        },
+        {
+          "key": "shadows",
+          "value": "Soft"
+        },
+        {
+          "key": "color",
+          "value": "#FFF6EA"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Sock_Probe",
+      "type": "ReflectionProbe",
+      "values": [
+        {
+          "key": "mode",
+          "value": "Baked"
+        },
+        {
+          "key": "boxProjection",
+          "value": "True"
+        },
+        {
+          "key": "size",
+          "value": "12.0,8.0,12.0"
+        },
+        {
+          "key": "importance",
+          "value": "1"
+        }
+      ],
+      "refs": []
+    },
+    {
+      "target": "Room_Wanage",
+      "type": "WanageController",
+      "values": [],
+      "refs": [
+        {
+          "key": "poles",
+          "target": "Pole0,Pole1,Pole2"
+        },
+        {
+          "key": "ringPrefab",
+          "target": "prefab:TestRing"
+        },
+        {
+          "key": "throwOrigin",
+          "target": "Sock_ThrowOrigin"
+        },
+        {
+          "key": "directionalLight",
+          "target": "Sock_Sun"
+        }
+      ]
+    }
+  ],
+  "hierarchy": [],
+  "generatedAt": "2026-10-19 08:03:20"
+}
